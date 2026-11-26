@@ -29,7 +29,7 @@ Tais como AngularJS, ReactJS, VueJS.
 - Python
 
 ##### Frameworks :
-Tais como React e NodeJS.
+Tais como NodeJS.
 
 ### Banco de Dados :
 Conhecimento em SQL e em bancos de dados relacionais, como MySQL.
