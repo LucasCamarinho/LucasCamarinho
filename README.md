@@ -3,15 +3,13 @@
 Você pode acessar meu portifolio online atravez desse link [ACESSAR PORTIFOLIO][link-LucasCamarinho]
 
 ### Sobre mim
-Meu nome é Lucas Camarinho, tenho 26 anos e faço Análise e Desenvolvimento de Sistemas.
+Meu nome é Lucas Camarinho, tenho 27 anos e sou formado em Análise e Desenvolvimento de Sistemas.
 
 Tenho uma página web chamada [MyCodeLibrary][link-MyCodeLibrary], com objtivo de ser uma grande biblioteca de códigos e documentar todo meu aprendizado, de maneira que possa ser revisitado e reestudado.
 
 Gosto de ambientes colaborativos, com pessoas acessíveis. Sou descontraído e tenho facilidade de manter boas relações.
 
 Trabalho bem em situações de crises ou sob estresse. Inteligência emocional e clareza são boas características que possuo.
-
-No futuro pretendo ingressar no curso de Ciência da computação e continuar me especializando, melhorar meu nível de inglês à nativo e aprender mais linguagem de programação.
 
 
 ### Skills
@@ -31,10 +29,10 @@ Tais como AngularJS, ReactJS, VueJS.
 - Python
 
 ##### Frameworks :
-Tais como Django e NodeJS.
+Tais como React e NodeJS.
 
 ### Banco de Dados :
-Conhecimento em SQL e em bancos de dados relacionais (como MySQL e SQLServer) e não relacionais (como MongoDB).
+Conhecimento em SQL e em bancos de dados relacionais, como MySQL.
 
 ### Mobile
 - Java
