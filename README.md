@@ -44,6 +44,5 @@ Tais como React Native, Flutter.
 ### Complementares:
 Versionamento de código e conhecimento sobre Git.
 
-[link-MyCodeLibrary]:https://lucasslopes.netlify.app/
-[link-TagguiSoftwares]:https://lucasslopes.netlify.app/
-[link-LucasCamarinho]:https://lucasslopes.netlify.app/
+[link-MyCodeLibrary]:mycodelibrary.netlify.app
+[link-LucasCamarinho]:lucascamarinho.netlify.app
