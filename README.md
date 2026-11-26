@@ -1,6 +1,6 @@
 # HI, I'm Lucas.
 
-Você pode acessar meu portifolio online atravez desse link [ACESSAR PORTIFOLIO][link-LucasCamarinho]
+Você pode acessar meu portfolio online atravez desse link [ACESSAR PORTIFOLIO][link-LucasCamarinho]
 
 ### Sobre mim
 Meu nome é Lucas Camarinho, tenho 27 anos e sou formado em Análise e Desenvolvimento de Sistemas.
