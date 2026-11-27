@@ -44,5 +44,5 @@ Tais como React Native, Flutter.
 ### Complementares:
 Versionamento de código e conhecimento sobre Git.
 
-[link-MyCodeLibrary]:mycodelibrary.netlify.app
-[link-LucasCamarinho]:lucascamarinho.netlify.app
+[link-MyCodeLibrary]:mycodelibrary.netlify.app.
+[link-LucasCamarinho]:lucascamarinho.netlify.app.
